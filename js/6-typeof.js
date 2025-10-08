@@ -1,0 +1,5 @@
+console.log(typeof 10)
+console.log(typeof 'Jainal')
+console.log(typeof null)
+console.log(typeof NaN)
+console.log(typeof function() {})
