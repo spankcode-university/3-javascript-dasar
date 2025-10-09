@@ -10,3 +10,24 @@ let angkaFilter = angka.filter(function (e) {
     return e > 5
 })
 console.log(angkaFilter)
+
+// =======================================================
+
+// Array.prototype.filter = function (callback) {
+//   const result = []
+//   for (let i = 0; i < this.length; i++) {
+//     if (callback(this[i], i, this)) {
+//       result.push(this[i])
+//     }
+//   }
+//   return result
+// }
+
+// filter()
+// │
+// ├─ Loop tiap elemen:
+// │   ├─ Kirim elemen ke callback
+// │   ├─ Jika callback return true → simpan elemen
+// │   └─ Jika false → lewati
+// │
+// └─ Return array baru berisi elemen yang lolos
